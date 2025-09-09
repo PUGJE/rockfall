@@ -13,6 +13,10 @@ This repo contains a minimal runnable scaffold for the Rockfall Risk Prediction 
 pip install -r requirements.txt
 ```
 
+### Dataset
+ Link for download - https://www.kaggle.com/datasets/lukhilaksh/rockfall-dataset?resource=download
+- Paste this in data folder
+
 ### Run API (FastAPI)
 
 ```
